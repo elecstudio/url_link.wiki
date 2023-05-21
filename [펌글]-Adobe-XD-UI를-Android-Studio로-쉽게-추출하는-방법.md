@@ -1,6 +1,6 @@
 Adobe XD UI를 Android Studio로 쉽게 추출하는 방법
 
-[원본 출처] https://www.geeksforgeeks.org
+[원본 출처] 
 https://www.geeksforgeeks.org/how-to-extract-adobe-xd-ui-to-android-studio-easily/
 
 ***
